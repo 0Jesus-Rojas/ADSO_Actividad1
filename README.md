@@ -1,2 +1,2 @@
-# ADSO_Actividad1
+# Ejercicios_Algoritmia
 Guia 1 dejada por el instructor Juan
