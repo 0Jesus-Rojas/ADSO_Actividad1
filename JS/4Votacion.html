@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>votacion</title>
+</head>
+<body>
+    <h1>Validar si una persona puede votar(edad>=18 y nacionalidad=Colombiana)</h1>
+    <label for="edad">Ingrese su edad</label>
+    <input type="number" id="edad"><br>
+    <label for="nacionalidad">Ingrese su nacionalidad(Colombia/extranjera)</label>
+    <input type="text" id="nacionalidad"><br>
+    <button onclick="VerificarVotar()">Verificar</button>
+    <p id="resultado"></p>
+
+    <script>
+        function VerificarVotar(){
+            let edad=parseFloat(document.getElementById("edad").value);
+            let nacionalidad=document.getElementById("nacionalidad").value
+            let resultado=""
+
+            if(edad>=18 && nacionalidad==="Colombia"){
+                resultado="Puede votar"
+            }else{
+                resultado="No puede votar"
+            }
+
+            document.getElementById("resultado").innerText=resultado;
+        }
+    </script>
+</body>
+</html>

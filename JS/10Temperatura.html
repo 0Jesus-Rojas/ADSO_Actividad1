@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>temperatura</title>
+</head>
+<body>
+    <h1>Verificar si la temperatura ingresada es adecuada para congelacion (<=0°C)</h1>
+    <label for="temperatura">Ingrese la temperatura</label>
+    <input type="text" id="temperatura">
+    <button onclick="ValidarTemperatura()">Validar</button>
+    <p id="resultado"></p>
+
+    <script>
+        function ValidarTemperatura(){
+            let temperatura = parseFloat(document.getElementById("temperatura").value);
+            let resultado="";
+
+            if(temperatura<=0){
+                resultado="La temperatura es adecuada para la congelacion";
+            }else{
+                resultado="La temperatura no es adecuada para la congelacion";
+            }
+            document.getElementById("resultado").innerText=resultado;
+        }
+    </script>
+</body>
+</html>

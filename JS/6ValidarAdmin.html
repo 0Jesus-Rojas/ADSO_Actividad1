@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Admin</title>
+</head>
+<body>
+    <h1>Validar si una cadena ingresada es "admin" para conceder su acceso</h1>
+    <label for="usuario">Ingrese su usuario (Admin/User)</label>
+    <input type="text" id="usuario">
+    <button onclick="ValidarUsuario()">Verificar</button>
+    <p id="resultado"></p>
+    <script>
+        function ValidarUsuario(){
+            let usuario = document.getElementById("usuario").value;
+            let=resultado=""
+
+            if (usuario === "Admin"){
+                resultado="Acceso concedido"
+            }else{
+                resultado="Acceso denegado"
+            }
+            document.getElementById("resultado").innerText=resultado;
+        }
+    </script>
+</body>
+</html>

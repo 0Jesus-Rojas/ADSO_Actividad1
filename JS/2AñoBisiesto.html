@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Año bisiesto</title>
+</head>
+<body>
+    <h1>Verificar si un año es bisiesto</h1>
+    <label for="anio">Ingrese un año</label>
+    <input type="number" id="anio">
+    <button onclick="VerificarAnio()">Verificar</button>
+    <p id="resultado"></p>
+    <script>
+        function VerificarAnio(){
+            let anio = parseFloat(document.getElementById("anio").value);
+            let resultado="";
+
+            if (anio%4==0){
+                resultado="El año es bisiesto";
+            }else{
+                resultado="El año no es bisiesto"
+            }
+            document.getElementById("resultado").innerText=resultado;
+        }
+    </script>
+</body>
+</html>
